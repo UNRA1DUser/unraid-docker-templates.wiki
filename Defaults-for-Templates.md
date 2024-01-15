@@ -30,3 +30,6 @@
 | ------------- | ------------- |
 | Data  | `<Config Name="Data" Target="/var/lib/mysql" Default="/mnt/user/appdata/mysql-official/data" Mode="rw" Description="Recommened: For better performance replace /mnt/user against /mnt/cache. Note: This requires appdata share caching set to Prefer or Only!" Type="Path" Display="always" Required="true" Mask="false"/>`  |
 | Logs  | `<Config Name="Logs" Target="/var/log/mysql" Default="/mnt/user/appdata/mysql-official/logs" Mode="rw" Description="" Type="Path" Display="always" Required="true" Mask="false"/>`  |
+| Database  | `<Config Name="Database" Target="/var/lib/postgresql" Default="/mnt/user/appdata/onlyoffice-official/onlyoffice-documentserver-server-official/database" Mode="rw" Description="" Type="Path" Display="always" Required="true" Mask="false"/>`  |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
