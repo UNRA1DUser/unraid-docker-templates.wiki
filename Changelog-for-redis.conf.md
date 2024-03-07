@@ -1,4 +1,4 @@
-# Changelog for [redis.conf](URL)
+# Changelog for [redis.conf](.conf/redis.conf)
 Original file is from redis Server with the Default Config -> https://github.com/redis/redis/blob/7.2/redis.conf
 
 
