@@ -1,4 +1,4 @@
-# Changelog for [redis.conf](.conf/redis.conf)
+# Changelog for [redis.conf](https://github.com/UNRA1DUser/unraid-docker-templates/blob/main/.conf/redis.conf)
 Original file is from redis Server with the Default Config -> https://github.com/redis/redis/blob/7.2/redis.conf
 
 
